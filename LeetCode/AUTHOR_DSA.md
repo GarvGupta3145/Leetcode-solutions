@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 20 / 238 (8.4%)
+- **Completed:** 21 / 238 (8.8%)
 
 ---
 
@@ -157,7 +157,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] 3Sum
 - [ ] 4Sum
 - [ ] Subarray Sum Equals K
-- [ ] Subarray Product Less Than K
+- [x] [Subarray Product Less Than K](./C++/Medium/713. Subarray Product Less Than K/)
 - [ ] Maximum Length of Subarray With Positive Product
 - [ ] Split Array into Consecutive Subsequences
 
