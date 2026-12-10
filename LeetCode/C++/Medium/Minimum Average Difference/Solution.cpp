@@ -2,7 +2,7 @@ class Solution {
 public:
     int minimumAverageDifference(vector<int>& nums) {
         int n=nums.size();
-        vector<>pre(n,0);
+        vector<long long>pre(n,0);
         pre[0]=nums[0];
         int mn=INT_MAX;
         int mind=-1;
