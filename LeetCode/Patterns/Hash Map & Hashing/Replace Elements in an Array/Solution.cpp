@@ -10,6 +10,7 @@ public:
             int b=operations[i][1];
             int ind=mpp[a];
             nums[ind]=b;
+            mpp
         }
         return nums;
     }
