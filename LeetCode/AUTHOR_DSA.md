@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 22 / 238 (9.2%)
+- **Completed:** 23 / 238 (9.7%)
 
 ---
 
@@ -54,7 +54,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Arranging Coins
 
 ### 📂 MODULE  2.8: GREEDY, SIMULATION & OPTIMI
-- [ ] Broken Calculator
+- [x] [Broken Calculator](./C++/Medium/1033. Broken Calculator/)
 - [ ] N-th Digit
 - [ ] Reach Target Score
 - [ ] Rectangle Area
